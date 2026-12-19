@@ -30,11 +30,13 @@ All 560 notes are linked. A note number opens the note at the end of that sectio
 - [Volume 5](https://github.com/downeasternman/thousand-nights-and-a-night-vol-5)
 - [Volume 6](https://github.com/downeasternman/thousand-nights-and-a-night-vol-6)
 - [Volume 7](https://github.com/downeasternman/thousand-nights-and-a-night-vol-7)
+- [Volume 9](https://github.com/downeasternman/thousand-nights-and-a-night-vol-9)
+- [Volume 10](https://github.com/downeasternman/thousand-nights-and-a-night-vol-10)
 - [All Burton editions](https://downeasternman.github.io/burton-editions/)
 
 ## Support this edition
 
-If this book is useful, you can support the work at [GitHub Sponsors](https://github.com/sponsors/downeasternman). Support helps finish Volumes 9–10 of the Nights.
+If this book is useful, you can support the work at [GitHub Sponsors](https://github.com/sponsors/downeasternman). Support helps prepare the Supplemental Nights.
 
 If you want another public-domain book prepared the same way, with linked notes and EPUB and Kobo files, open an issue on this repository and name the book.
 
