@@ -34,7 +34,7 @@ All 560 notes are linked. A note number opens the note at the end of that sectio
 
 ## Support this edition
 
-If this book is useful, you can support the work at [GitHub Sponsors](https://github.com/sponsors/downeasternman). Support helps finish Volumes 9–10 of the Nights and prepare the Pilgrimage as two volumes.
+If this book is useful, you can support the work at [GitHub Sponsors](https://github.com/sponsors/downeasternman). Support helps finish Volumes 9–10 of the Nights.
 
 If you want another public-domain book prepared the same way, with linked notes and EPUB and Kobo files, open an issue on this repository and name the book.
 
